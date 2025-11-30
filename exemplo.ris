@@ -1,0 +1,115 @@
+TY  - JOUR
+TI  - Machine Learning Applications in Healthcare
+AU  - Silva, João
+AU  - Santos, Maria
+AU  - Oliveira, Carlos
+PY  - 2023
+JO  - Journal of Medical Informatics
+VL  - 45
+IS  - 3
+SP  - 234
+EP  - 256
+DO  - 10.1016/j.jmi.2023.03.015
+UR  - https://www.sciencedirect.com/science/article/pii/S1386505623000847
+AB  - This study reviews recent advances in machine learning applications for healthcare diagnosis and treatment planning. We examined over 200 peer-reviewed articles published between 2020-2023.
+KW  - Machine Learning
+KW  - Healthcare
+KW  - Artificial Intelligence
+KW  - Medical Diagnosis
+
+TY  - JOUR
+TI  - Deep Learning for Natural Language Processing
+AU  - Chen, Wei
+AU  - Kumar, Rajesh
+AU  - Wang, Lisa
+PY  - 2023
+JO  - Computational Linguistics Review
+VL  - 12
+IS  - 2
+SP  - 89
+EP  - 112
+DO  - 10.1162/coli_a_00456
+UR  - https://direct.mit.edu/coli/article/12/2/89
+AB  - This paper presents a comprehensive survey of deep learning techniques applied to natural language processing tasks including machine translation, sentiment analysis, and named entity recognition.
+KW  - Deep Learning
+KW  - NLP
+KW  - Neural Networks
+
+TY  - JOUR
+TI  - Blockchain Technology in Supply Chain Management
+AU  - Patel, Amit
+AU  - Brown, Jennifer
+PY  - 2023
+JO  - International Journal of Supply Chain Management
+VL  - 28
+IS  - 1
+SP  - 45
+EP  - 67
+DO  - 10.1080/13675567.2023.2165432
+UR  - https://www.tandfonline.com/doi/full/10.1080/13675567.2023.2165432
+AB  - This research explores the implementation of blockchain technology for improving transparency and efficiency in global supply chains. Case studies from major corporations are presented.
+KW  - Blockchain
+KW  - Supply Chain
+KW  - Logistics
+
+TY  - JOUR
+TI  - Climate Change Impacts on Agricultural Productivity
+AU  - Müller, Hans
+AU  - Dubois, Marie
+AU  - Tanaka, Yuki
+PY  - 2023
+JO  - Environmental Research Letters
+VL  - 18
+IS  - 5
+SP  - 054021
+DO  - 10.1088/1748-9326/acd981
+UR  - https://iopscience.iop.org/article/10.1088/1748-9326/acd981
+AB  - This study quantifies the effects of climate change on crop yields across multiple regions over the past 40 years using satellite data and climate models.
+KW  - Climate Change
+KW  - Agriculture
+KW  - Environmental Impact
+
+TY  - JOUR
+TI  - Quantum Computing: Current Status and Future Prospects
+AU  - Nakamura, Kento
+AU  - Goldman, Rachel
+AU  - Schmidt, Klaus
+PY  - 2023
+JO  - Nature Reviews Physics
+VL  - 5
+IS  - 4
+SP  - 196
+EP  - 210
+DO  - 10.1038/s42254-023-00591-2
+UR  - https://www.nature.com/articles/s42254-023-00591-2
+AB  - A comprehensive review of recent advances in quantum computing hardware and algorithms, including discussions of practical applications and remaining challenges.
+KW  - Quantum Computing
+KW  - Quantum Algorithms
+KW  - Technology
+
+TY  - CONF
+TI  - Enhancing Cybersecurity Through AI-Driven Threat Detection
+AU  - Johnson, David
+AU  - Lee, Michelle
+PY  - 2023
+UR  - https://arxiv.org/abs/2303.12345
+AB  - Conference paper on using artificial intelligence for real-time cybersecurity threat detection and response.
+KW  - Cybersecurity
+KW  - Artificial Intelligence
+KW  - Threat Detection
+
+TY  - JOUR
+TI  - Novel Approaches to Protein Folding Prediction
+AU  - Biol, Alexandra
+AU  - Chimie, Pierre
+PY  - 2023
+JO  - Protein Science
+VL  - 32
+IS  - 3
+SP  - e4567
+DO  - 10.1002/pro.4567
+UR  - https://onlinelibrary.wiley.com/doi/10.1002/pro.4567
+AB  - This research presents a new methodology for predicting three-dimensional protein structures using deep learning models trained on structural databases.
+KW  - Protein Folding
+KW  - Structural Biology
+KW  - Deep Learning

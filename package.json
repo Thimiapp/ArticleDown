@@ -1,0 +1,23 @@
+{
+  "name": "ArticleDown",
+  "version": "1.0.0",
+  "description": "Web app para download automático de artigos científicos",
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o"
+  },
+  "keywords": [
+    "articles",
+    "download",
+    "RIS",
+    "CAFe",
+    "scientific",
+    "research"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/ArticleDown"
+  }
+}

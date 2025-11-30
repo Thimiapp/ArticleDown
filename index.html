@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArticleDown - Download Automático de Artigos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 ArticleDown</h1>
+            <p class="subtitle">Download automático de artigos científicos</p>
+        </header>
+
+        <div class="auth-section">
+            <button id="loginCafeBtn" class="btn btn-secondary">
+                🔐 Login via CAFe
+            </button>
+            <div id="userInfo" class="user-info hidden">
+                <span id="userName"></span>
+                <button id="logoutBtn" class="btn btn-small">Logout</button>
+            </div>
+        </div>
+
+        <main>
+            <section class="upload-section">
+                <h2>Passo 1: Enviar arquivo RIS</h2>
+                <div class="upload-area" id="uploadArea">
+                    <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <p>Arraste seu arquivo RIS aqui ou clique para selecionar</p>
+                    <input type="file" id="fileInput" accept=".ris,.txt" hidden>
+                </div>
+                <div id="fileInfo" class="file-info hidden">
+                    <p>Arquivo: <strong id="fileName"></strong></p>
+                    <p>Artigos encontrados: <strong id="articleCount">0</strong></p>
+                </div>
+            </section>
+
+            <section class="articles-section">
+                <h2>Passo 2: Revisar Artigos</h2>
+                <div id="articlesList" class="articles-list"></div>
+                <div id="noArticles" class="no-articles">
+                    Envie um arquivo RIS para ver os artigos
+                </div>
+            </section>
+
+            <section class="download-section">
+                <h2>Passo 3: Baixar Artigos</h2>
+                <div class="controls">
+                    <button id="selectAllBtn" class="btn btn-secondary" disabled>
+                        ☑️ Selecionar Todos
+                    </button>
+                    <button id="downloadBtn" class="btn btn-primary" disabled>
+                        ⬇️ Baixar Selecionados
+                    </button>
+                </div>
+                <div id="downloadProgress" class="progress-section hidden">
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <p id="progressText">Iniciando downloads...</p>
+                    <div id="downloadLog" class="download-log"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="ris-parser.js"></script>
+    <script src="cafe-auth.js"></script>
+    <script src="article-downloader.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
